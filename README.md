@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://siddheshfulawade.com"><img src="https://img.shields.io/badge/Portfolio-siddheshfulawade.com-0969da?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/siddhesh-fulawade"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/siddhesh-fulawade-761903216/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:hello@siddheshfulawade.com"><img src="https://img.shields.io/badge/Email-hello%40siddheshfulawade.com-1a7f37?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=TheSiddheshFulawade&label=Profile%20views&color=9a6700&style=for-the-badge" alt="Profile views">
 </p>
