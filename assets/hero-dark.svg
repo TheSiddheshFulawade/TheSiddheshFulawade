@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Siddhesh Fulawade, full stack Java engineer: distributed systems and resilient backends">
+  <style>
+    .bg { fill: #0d1117; }
+    .grid { stroke: #1f2a37; stroke-width: 1; }
+    .name { font: 700 46px "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .role { font: 500 20px "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .lead { font: 400 21px "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+    .ph { font: 600 21px "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; fill: #58a6ff; opacity: 0; animation: cycle 12s infinite; }
+    .p2 { animation-delay: 3s; } .p3 { animation-delay: 6s; } .p4 { animation-delay: 9s; }
+    @keyframes cycle { 0% { opacity: 0; transform: translateY(8px); } 4% { opacity: 1; transform: translateY(0); } 22% { opacity: 1; } 26% { opacity: 0; } 100% { opacity: 0; } }
+    .node { fill: #58a6ff; }
+    .link { stroke: #30363d; stroke-width: 2; fill: none; }
+    .pulse { fill: #3fb950; animation: travel 4s linear infinite; offset-path: path("M720 150 L820 90 L920 150 L820 210 Z"); }
+    .pulse.b { animation-delay: 2s; fill: #d29922; }
+    @keyframes travel { from { offset-distance: 0%; } to { offset-distance: 100%; } }
+    .bar { fill: url(#g); animation: glow 6s ease-in-out infinite alternate; }
+    @keyframes glow { from { opacity: .55; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .ph, .pulse, .bar { animation: none; }
+      .ph { opacity: 0; } .p4 { opacity: 1; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#58a6ff"/><stop offset=".5" stop-color="#3fb950"/><stop offset="1" stop-color="#d29922"/></linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#21262d"/></pattern>
+  </defs>
+  <rect class="bg" width="1000" height="300" rx="14"/>
+  <rect width="1000" height="300" rx="14" fill="url(#dots)"/>
+  <rect class="bar" x="0" y="294" width="1000" height="6"/>
+
+  <text class="name" x="48" y="92">Siddhesh Fulawade</text>
+  <text class="role" x="48" y="128">Full stack Java engineer · distributed systems and resilient backends</text>
+  <text class="lead" x="48" y="190">I engineer systems designed to stay correct</text>
+  <text class="ph p1" x="48" y="222">under concurrent load.</text>
+  <text class="ph p2" x="48" y="222">when a message arrives twice.</text>
+  <text class="ph p3" x="48" y="222">when a dependency goes down.</text>
+  <text class="ph p4" x="48" y="222">under partial failure.</text>
+
+  <g aria-hidden="true">
+    <path class="link" d="M720 150 L820 90 L920 150 L820 210 Z"/>
+    <path class="link" d="M820 90 L820 210"/>
+    <circle class="node" cx="720" cy="150" r="9"/>
+    <circle class="node" cx="820" cy="90" r="9"/>
+    <circle class="node" cx="920" cy="150" r="9"/>
+    <circle class="node" cx="820" cy="210" r="9"/>
+    <circle class="pulse" r="5"/>
+    <circle class="pulse b" r="5"/>
+  </g>
+</svg>
