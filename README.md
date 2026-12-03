@@ -24,7 +24,6 @@ then write the tests that try to break it.
   thread-safe transaction processing, and recovery when a dependency fails.
 - 🤖 **Before:** cloud and applied-AI backends for an AI startup in Espoo, Finland (remote): Azure Functions, vector search,
   GPT summaries. Earlier, backends for four med-tech research projects at a university lab.
-- 🏆 **Rising Star Award**, September 2025.
 - 🌍 Open to **backend and full stack engineering roles** where reliability, scale and clean design matter, in any industry.
 
 ---
